@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+1.💻 Skilled in Verilog, C, Python, and FPGA-based digital system design.<br>2.🔧 Experienced in building real-world electronics projects using microcontrollers, sensors, and various electronic components.<br>3.🖥️ Worked on FPGA projects, dashboards, and different types of web applications.<br>4.🏠 Developed a voice-controlled home automation system with applications such as light/fan control and home monitoring.<br>5.🎨 Enjoy creating modern, responsive, and user-friendly UI/UX designs for dashboards and web applications.<br>6.🔌 Experienced in PCB design, soldering, circuit building, and hardware debugging.<br>7.⏱️ Developed projects including digital clocks, frequency-based music/speaker systems, and other electronic applications.<br>8.🤖 Interested in Machine Learning and real-world AI applications, including research on Type 1 and Type 2 Diabetes classification.<br>9.📄 Worked on an ML-based diabetes research project that resulted in a published paper.<br>10.🧩 Currently improving my backend development and system design skills while exploring new technologies.<br>11.🚀 Passionate about innovative projects, problem-solving, hackathons, and learning new technologies.<br>12.🌱 Continuously improving my skills in FPGA, VLSI, embedded systems, PCB design, programming, and ML.<br>13.🤝 Always excited to build, learn, collaborate, and create solutions for real-world problems.<br>14.🎨 Enjoy creating modern, responsive, and user-friendly UI/UX designs for dashboards and web applications.  <br>15.🌱 Currently improving my backend development and system design skills while exploring new technologies
 
-<!--
-**patnamyasaswini-lang/patnamyasaswini-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/feed/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@patnamyasaswini@gmail.com) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:patnamyasaswini@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat-square&logo=adobe%20photoshop&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=flat-square&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?style=flat-square&logo=affinity-photo&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=flat-square&logo=sketch&logoColor=black) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white) ![Zigbee](https://img.shields.io/badge/zigbee-%23EB0443.svg?style=flat-square&logo=zigbee&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=flat-square&logo=adobeindesign&logoColor=FF3366) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=patnamyasaswini-lang&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=patnamyasaswini-lang&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=patnamyasaswini-lang&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=patnamyasaswini-lang&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
